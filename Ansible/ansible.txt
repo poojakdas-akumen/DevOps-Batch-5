@@ -1,0 +1,20 @@
+Ansible
+
+Ansible is an open-source IT automation engine that automates provisioning, configuration management, application deployment, orchestration, and many other IT processes. Unlike other management tools, Ansible is agentless meaning it installs no software or agents on the remote systems it manages.
+
+It uses YAML (Yet Another Markup Language), a simple English-like language, to describe automation jobs in files called Playbooks.
+
+
+
+Key Features of Ansible
+Agentless: No software or daemons need to be installed on the managed nodes. It uses existing SSH (Linux) or WinRM (Windows) facilities.
+
+Idempotency: A core philosophy of Ansible. It ensures that running a playbook multiple times results in the same system state, preventing side effects. If a service is already running, Ansible won't try to start it again.
+
+Declarative Syntax: You define what the system state should look like (e.g., "Nginx should be present"), and Ansible handles how to achieve it.
+
+Extensible: Supports hundreds of built-in modules and allows for custom modules written in Python.
+
+
+Ansible Architecture
+The Ansible architecture is straightforward. It consists of a Control Node (where Ansible is installed) and Managed Nodes (the servers you are automating).
